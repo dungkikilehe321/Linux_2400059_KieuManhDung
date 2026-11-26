@@ -1,0 +1,38 @@
+===== THONG TIN HE THONG =====
+Nguoi dung : dinh_vu
+May tinh   : LAPTOP-1UJALOVP
+Ngay gio   : 26/11/2026 19:27:22
+Kernel     : 6.18.58.1-microsoft-standard-WSL2
+
+----- RAM -----
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       563Mi       6.9Gi       4.4Mi       250Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+----- O DIA -----
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  370G  107G  78% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.8G  954G   1% /
+none            3.8G   32K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  848K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             476G  370G  107G  78% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse        4.5M  4.5M     0 100% /snap/tree/54
+snapfuse         75M   75M     0 100% /snap/core22/3129
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           778M   12K  778M   1% /run/user/1000
+
+----- KET NOI MANG -----
+Co ket noi mang
