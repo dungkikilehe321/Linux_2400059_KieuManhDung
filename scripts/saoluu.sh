@@ -31,4 +31,6 @@ echo "$(date '+%Y-%m-%d %H:%M:%S') | $TENFILE | $TRANGTHAI" >> "$LOG"
 # 5. Hien thi danh sach file da sao luu
 echo "--- Danh sach file da sao luu ---"
 ls -lh "$BACKUP"
-
+# Chi giu lai 5 ban sao luu moi nhat
+cd "$BACKUP" && ls -1t backup_*.tar.gz | tail -n +6 | xargs -r rm --
+echo "Da giu lai toi da 5 ban sao luu moi nhat."
